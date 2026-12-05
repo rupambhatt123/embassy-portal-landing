@@ -1,0 +1,341 @@
+{
+  "common": {
+    "siteName": "Diplomatic Mission & Consular Wing",
+    "phone": "+1 000 000 000",
+    "email": "support@xyz.com",
+    "address": "100 S Main Street, New York, NY 10001",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://whatsapp.com"
+    }
+  },
+  "categories": {
+    "DiplomaticMission": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "DiplomaticHeader1": {
+              "logo": "/logo.png",
+              "navLinks": [
+                { "title": "HOME", "path": "/#home" },
+                { "title": "ABOUT US", "path": "/#about" },
+                { "title": "SERVICES", "path": "/#services" },
+                { "title": "VISAS", "path": "/#visas" },
+                { "title": "TEAM", "path": "/#staff" },
+                { "title": "CONTACT US", "path": "/#contact" }
+              ],
+              "ctaButton": {
+                "text": "APPOINTMENT",
+                "path": "/#contact"
+              }
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "DiplomaticBanner1": {
+              "slideMs": 6000,
+              "slides": [
+                {
+                  "id": 1,
+                  "titleLine1": "Embassy & Consular",
+                  "titleHighlight": "Affairs in the United States",
+                  "image": "/about1.webp"
+                }
+              ]
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "DiplomaticAbout1": {
+              "badge": "About us",
+              "headingLine1": "Strengthen your ties with",
+              "headingLine2": "diplomatic mission.",
+              "description": "We provide sovereign representation, expedited citizen passports, visa processing, and strategic trade partnerships under the Vienna Convention.",
+              "badgeText": "VIENNA CONVENTION • CONSULAR CARE • TRADE ACCORDS •",
+              "images": {
+                "arch": "/about1.webp",
+                "circle": "/about2.webp",
+                "blob": "/about3.webp"
+              },
+              "highlights": [
+                {
+                  "icon": "ShieldCheck",
+                  "title": "Vienna Accord",
+                  "subtitle": "Sovereign Legal Seal"
+                },
+                {
+                  "icon": "Globe2",
+                  "title": "Bilateral Pacts",
+                  "subtitle": "5 Consular Enclaves"
+                },
+                {
+                  "icon": "Users2",
+                  "title": "Citizen Welfare",
+                  "subtitle": "24/7 Consular Protection"
+                },
+                {
+                  "icon": "Scale",
+                  "title": "Trade Accords",
+                  "subtitle": "Bilateral Commerce Link"
+                }
+              ],
+              "ctaButton": {
+                "text": "View our services",
+                "href": "/#services"
+              }
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "DiplomaticServices1": {
+              "headingLine1": "Our",
+              "headingHighlight": "services",
+              "viewAllText": "View all services",
+              "viewAllHref": "/#services",
+              "viewDossierText": "View details",
+              "items": [
+                {
+                  "slug": "passport-renewals",
+                  "title": "10-Year Adult & Child Passport Renewals",
+                  "tag": "Priority Processing",
+                  "description": "Official DS-82 mail-in services and in-person DS-11 consular interview appointments for lost, stolen, or expired passports.",
+                  "fee": "$130 Government Fee",
+                  "time": "2-3 Weeks Processing",
+                  "enclave": "Washington, D.C. & Regional Consulates",
+                  "image": "/service1.webp"
+                },
+                {
+                  "slug": "birth-abroad-crba",
+                  "title": "Consular Report of Birth Abroad (CRBA)",
+                  "tag": "Citizenship Transmission",
+                  "description": "Issuance of official federal birth registration (Form FS-240) establishing sovereign citizenship for children born abroad.",
+                  "fee": "$100 Official Fee",
+                  "time": "3-4 Weeks Turnaround",
+                  "enclave": "Consular Gate 1",
+                  "image": "/service2.webp"
+                },
+                {
+                  "slug": "legal-notarials-apostille",
+                  "title": "Hague Apostille & Legal Notarials",
+                  "tag": "Sovereign Attestation",
+                  "description": "Consular sworn statements, power of attorney authentications, real estate deeds, and educational credential verifications.",
+                  "fee": "$50 Per Seal / Notary",
+                  "time": "Same Day Appointments",
+                  "enclave": "Notarial Section",
+                  "image": "/service3.webp"
+                },
+                {
+                  "slug": "emergency-crisis-desk",
+                  "title": "24/7 Sovereign Emergency Crisis Desk",
+                  "tag": "Immediate Protection",
+                  "description": "Immediate emergency aid for hospitalized citizens, missing individuals, legal arrests, and emergency evacuation flights.",
+                  "fee": "Direct Sovereign Assistance",
+                  "time": "Immediate 24/7 Hotline",
+                  "enclave": "Emergency Operations",
+                  "image": "/service4.webp"
+                },
+                {
+                  "slug": "emergency-temporary-passports",
+                  "title": "Emergency Temporary Passports",
+                  "tag": "Urgent Departure",
+                  "description": "Same-day urgent emergency travel documents issued for stranded travelers with immediate flights.",
+                  "fee": "$100 Statutory Charge",
+                  "time": "Issued within 24 Hours",
+                  "enclave": "",
+                  "image": "/service5.webp"
+                },
+                {
+                  "slug": "corporate-attestations",
+                  "title": "Commercial Manifest & Corporate Attestations",
+                  "tag": "Economic Desk",
+                  "description": "Authenticating bilateral shipping certificates, commercial invoices, and corporate legal proxies.",
+                  "fee": "$80 Consular Charge",
+                  "time": "48-72 Hours",
+                  "enclave": "Trade Verification Cell",
+                  "image": "/service6.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Visa": {
+          "variants": {
+            "DiplomaticVisa1": {
+              "headingWords": ["Visas", "&", "Immigration"],
+              "autoplayMs": 4000,
+              "flightPath": "M0 380 C 300 40, 800 40, 1100 260 S 1600 420, 1800 120",
+              "marqueeText": "B-1 / B-2  •  F-1 / M-1  •  H-1B  •  ",
+              "protocolsLinkText": "Application protocols",
+              "protocolsHref": "/#visas",
+              "bottomBtnText": "View all visa protocols",
+              "bottomBtnHref": "/#visas",
+              "visas": [
+                {
+                  "id": 1,
+                  "icon": "Plane",
+                  "code": "B-1 / B-2",
+                  "title": "Business & Tourism Visitors",
+                  "tag": "DS-160 Standard",
+                  "description": "Official non-immigrant clearance for leisure transit, business negotiations, and sovereign symposium participation.",
+                  "validity": "10-Year Multiple Entry",
+                  "image": "/visa1.webp"
+                },
+                {
+                  "id": 2,
+                  "icon": "GraduationCap",
+                  "code": "F-1 / M-1",
+                  "title": "Academic & Student Exchange",
+                  "tag": "Priority Windows",
+                  "description": "Expedited consular appointment slots for undergraduate, master's degree, and vocational academic programs in the U.S.",
+                  "validity": "Duration of Status (D/S)",
+                  "image": "/visa2.webp"
+                },
+                {
+                  "id": 3,
+                  "icon": "Briefcase",
+                  "code": "H-1B Specialty",
+                  "title": "Skilled Corporate Specialists",
+                  "tag": "Petition-Based",
+                  "description": "Employment authorization clearance for technology, engineering, and research professionals with approved I-129.",
+                  "validity": "Up to 3 Years (Renewable)",
+                  "image": "/visa3.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Staff": {
+          "variants": {
+            "DiplomaticStaff1": {
+              "headingLine1": "OUR",
+              "headingHighlight": "TEAM",
+              "autoplayMs": 4500,
+              "viewAllText": "View all profiles",
+              "viewAllHref": "/#staff",
+              "sealText": "AMBASSADOR • DEPUTY CHIEF OF MISSION • CONSULAR AFFAIRS • AMBASSADOR • DEPUTY CHIEF OF MISSION •",
+              "envoys": [
+                {
+                  "id": 1,
+                  "name": "Jonathan Reynolds",
+                  "role": "Ambassador Extraordinary & Plenipotentiary",
+                  "department": "Executive Mission Leadership",
+                  "bio": "Leading sovereign bilateral diplomacy, strategic defense agreements, and commercial partnerships across the United States.",
+                  "image": "/staff1.webp"
+                },
+                {
+                  "id": 2,
+                  "name": "Dr. Sarah Chen",
+                  "role": "Deputy Chief of Mission",
+                  "department": "Diplomatic Affairs & Operations",
+                  "bio": "Supervising mission governance, inter-agency coordination, and bilateral outreach across all regional consulates.",
+                  "image": "/staff2.webp"
+                },
+                {
+                  "id": 3,
+                  "name": "Marcus Vance",
+                  "role": "Minister Counselor for Consular Affairs",
+                  "department": "Consular Services Wing",
+                  "bio": "Overseeing citizen services, expedited passport renewals, and legitimate travel visa facilitation.",
+                  "image": "/staff3.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "DiplomaticContact1": {
+              "badge": "CHANCERY & REGIONAL CONSULATES",
+              "headingLine": "Contact Us &",
+              "headingHighlight": "Consular Enclaves",
+              "autoplayMs": 4500,
+              "cardTag": "Diplomatic Mission Enclave",
+              "button": {
+                "label": "VIEW ALL LOCATIONS & GATES",
+                "href": "/#contact"
+              },
+              "consulates": [
+                {
+                  "id": 1,
+                  "city": "Washington, D.C. (Chancery)",
+                  "address": "2536 Massachusetts Ave NW, Washington, DC 20008",
+                  "phone": "+1 202 939 7000",
+                  "image": "/about1.webp"
+                },
+                {
+                  "id": 2,
+                  "city": "New York Consulate",
+                  "address": "3 E 64th St, New York, NY 10065",
+                  "phone": "+1 212 879 7800",
+                  "image": "/about2.webp"
+                },
+                {
+                  "id": 3,
+                  "city": "San Francisco Consulate",
+                  "address": "540 Arguello Blvd, San Francisco, CA 94118",
+                  "phone": "+1 415 668 0662",
+                  "image": "/about3.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "DiplomaticFooter1": {
+              "logo": {
+                "src": "/logo.png",
+                "alt": "Global Diplomatic Mission"
+              },
+              "aboutText": "Official sovereign representation facilitating diplomatic clearances, visa adjudications, and bilateral accords.",
+              "socialLinks": [
+                { "name": "Instagram", "href": "https://instagram.com" },
+                { "name": "Twitter", "href": "https://twitter.com" },
+                { "name": "WhatsApp", "href": "https://whatsapp.com" }
+              ],
+              "servicesHeading": "Our Services",
+              "servicesLinks": [
+                { "name": "Passport Issuance & Renewal", "href": "/#services" },
+                { "name": "Consular Report of Birth Abroad (CRBA)", "href": "/#services" },
+                { "name": "Hague Apostille & Notarials", "href": "/#services" },
+                { "name": "Emergency Crisis Desk", "href": "/#services" },
+                { "name": "Emergency Temporary Passports", "href": "/#services" },
+                { "name": "Corporate Attestations", "href": "/#services" }
+              ],
+              "quickNavHeading": "Quick Navigation",
+              "quickNavLinks": [
+                { "name": "About Us", "href": "/#about" },
+                { "name": "Visa Information", "href": "/#visas" },
+                { "name": "Embassy Staff", "href": "/#staff" },
+                { "name": "Contact Us", "href": "/#contact" },
+                { "name": "Appointment", "href": "/#contact" }
+              ],
+              "contactHeading": "Consular Desk",
+              "contactDetails": {
+                "email": {
+                  "address": "support@xyz.com",
+                  "label": "Diplomatic Clearance Query"
+                },
+                "phone": {
+                  "number": "+1 000 000 000",
+                  "label": "24/7 Consular Emergency Line"
+                },
+                "address": {
+                  "location": "100 S Main Street, New York, NY 10001",
+                  "label": "Official Consular Premises"
+                }
+              },
+              "legal": {
+                "copyright": "© 2026 Global Diplomatic Mission & Consular Corp. All rights reserved.Powered by Lestow."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
