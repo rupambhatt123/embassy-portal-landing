@@ -1,12 +1,16 @@
-export interface NavChildLink {
+export interface NavLinkItem {
   title: string;
   path: string;
 }
 
-export interface NavLinkItem {
-  title: string;
-  path: string;
-  children?: NavChildLink[];
+export interface SocialLinkItem {
+  name: string;
+  href: string;
+}
+
+export interface FooterLinkItem {
+  name: string;
+  href: string;
 }
 
 export interface BannerSlide {
@@ -16,7 +20,7 @@ export interface BannerSlide {
   image: string;
 }
 
-export interface AboutHighlight {
+export interface AboutHighlightItem {
   icon: string;
   title: string;
   subtitle: string;
@@ -31,9 +35,6 @@ export interface ServiceItem {
   time: string;
   enclave: string;
   image: string;
-  detailedOverview?: string;
-  prerequisites?: string[];
-  steps?: string[];
 }
 
 export interface VisaItem {
@@ -43,7 +44,6 @@ export interface VisaItem {
   title: string;
   tag: string;
   description: string;
-  fee: string;
   validity: string;
   image: string;
 }
@@ -57,12 +57,9 @@ export interface EnvoyItem {
   image: string;
 }
 
-export interface BlogPostItem {
-  id: number;
+export interface AppointmentInstructionItem {
   title: string;
-  category: string;
-  summary: string;
-  image: string;
+  detail: string;
 }
 
 export interface ConsulateItem {
@@ -71,16 +68,6 @@ export interface ConsulateItem {
   address: string;
   phone: string;
   image: string;
-}
-
-export interface FooterLinkItem {
-  name: string;
-  href: string;
-}
-
-export interface FooterSocialItem {
-  name: string;
-  href: string;
 }
 
 export interface DiplomaticMissionData {
@@ -98,17 +85,6 @@ export interface DiplomaticMissionData {
   categories: {
     DiplomaticMission: {
       sections: {
-        Topbar: {
-          variants: {
-            DiplomaticTopbar1: {
-              address: string;
-              phone: string;
-              email: string;
-              appointmentButtonText: string;
-              appointmentButtonLink: string;
-            };
-          };
-        };
         Header: {
           variants: {
             DiplomaticHeader1: {
@@ -142,7 +118,7 @@ export interface DiplomaticMissionData {
                 circle: string;
                 blob: string;
               };
-              highlights: AboutHighlight[];
+              highlights: AboutHighlightItem[];
               ctaButton: {
                 text: string;
                 href: string;
@@ -190,19 +166,31 @@ export interface DiplomaticMissionData {
             };
           };
         };
-        Blog: {
+        Appointment: {
           variants: {
-            DiplomaticBlog1: {
+            DiplomaticAppointment1: {
               badge: string;
-              headingLine1: string;
-              headingLine2: string;
-              marqueeA: string;
-              marqueeB: string;
-              autoplayMs: number;
-              readAdvisoryBtnText: string;
-              viewAllBtnText: string;
-              viewAllLink: string;
-              posts: BlogPostItem[];
+              headingLine: string;
+              headingHighlight: string;
+              description: string;
+              instructions: AppointmentInstructionItem[];
+              fields: {
+                fullNameLabel: string;
+                fullNamePlaceholder: string;
+                emailLabel: string;
+                emailPlaceholder: string;
+                phoneLabel: string;
+                phonePlaceholder: string;
+                consulateLabel: string;
+                serviceLabel: string;
+                dateLabel: string;
+                timeLabel: string;
+                notesLabel: string;
+                notesPlaceholder: string;
+              };
+              timeSlots: string[];
+              submitText: string;
+              successMessage: string;
             };
           };
         };
@@ -230,16 +218,25 @@ export interface DiplomaticMissionData {
                 alt: string;
               };
               aboutText: string;
-              socialLinks: FooterSocialItem[];
+              socialLinks: SocialLinkItem[];
               servicesHeading: string;
               servicesLinks: FooterLinkItem[];
               quickNavHeading: string;
               quickNavLinks: FooterLinkItem[];
               contactHeading: string;
               contactDetails: {
-                email: { address: string; label: string };
-                phone: { number: string; label: string };
-                address: { location: string; label: string };
+                email: {
+                  address: string;
+                  label: string;
+                };
+                phone: {
+                  number: string;
+                  label: string;
+                };
+                address: {
+                  location: string;
+                  label: string;
+                };
               };
               legal: {
                 copyright: string;
