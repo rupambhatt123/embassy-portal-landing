@@ -27,7 +27,7 @@
               ],
               "ctaButton": {
                 "text": "APPOINTMENT",
-                "path": "/#contact"
+                "path": "/#appointment"
               }
             }
           }
@@ -246,6 +246,48 @@
             }
           }
         },
+        "Appointment": {
+          "variants": {
+            "DiplomaticAppointment1": {
+              "badge": "CONSULAR SCHEDULING DESK",
+              "headingLine": "Book Your",
+              "headingHighlight": "Appointment",
+              "description": "Schedule an in-person consular interview, passport renewal, or notarial attestation at your nearest U.S. diplomatic enclave.",
+              "instructions": [
+                {
+                  "title": "Valid Government ID Required",
+                  "detail": "Carry your original passport or federal photo identification for security gate clearance."
+                },
+                {
+                  "title": "Arrive 15 Minutes Early",
+                  "detail": "Electronic devices and large bags are restricted inside the consular chancery premises."
+                }
+              ],
+              "fields": {
+                "fullNameLabel": "Full Legal Name",
+                "fullNamePlaceholder": "Enter your full name as on passport",
+                "emailLabel": "Email Address",
+                "emailPlaceholder": "you@example.com",
+                "phoneLabel": "Phone Number",
+                "phonePlaceholder": "+1 (000) 000-0000",
+                "consulateLabel": "Select Consular Enclave",
+                "serviceLabel": "Consular Service Type",
+                "dateLabel": "Preferred Date",
+                "timeLabel": "Preferred Time Slot",
+                "notesLabel": "Additional Case Details",
+                "notesPlaceholder": "Mention passport number, DS-160 confirmation, or urgent travel dates..."
+              },
+              "timeSlots": [
+                "09:00 AM - 10:00 AM",
+                "10:30 AM - 11:30 AM",
+                "01:30 PM - 02:30 PM",
+                "03:00 PM - 04:00 PM"
+              ],
+              "submitText": "Confirm Appointment Request",
+              "successMessage": "Your consular appointment request has been logged. Our scheduling desk will send confirmation details to your email shortly."
+            }
+          }
+        },
         "Contact": {
           "variants": {
             "DiplomaticContact1": {
@@ -312,7 +354,7 @@
                 { "name": "Visa Information", "href": "/#visas" },
                 { "name": "Embassy Staff", "href": "/#staff" },
                 { "name": "Contact Us", "href": "/#contact" },
-                { "name": "Appointment", "href": "/#contact" }
+                { "name": "Appointment", "href": "/#appointment" }
               ],
               "contactHeading": "Consular Desk",
               "contactDetails": {
