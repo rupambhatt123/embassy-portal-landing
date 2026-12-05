@@ -263,21 +263,21 @@
                   "id": 1,
                   "city": "Washington, D.C. (Chancery)",
                   "address": "2536 Massachusetts Ave NW, Washington, DC 20008",
-                  "phone": "+1 202 939 7000",
+                  "phone": "+1 000 000 000",
                   "image": "/about1.webp"
                 },
                 {
                   "id": 2,
                   "city": "New York Consulate",
                   "address": "3 E 64th St, New York, NY 10065",
-                  "phone": "+1 212 879 7800",
+                  "phone": "+1 000 000 000",
                   "image": "/about2.webp"
                 },
                 {
                   "id": 3,
                   "city": "San Francisco Consulate",
                   "address": "540 Arguello Blvd, San Francisco, CA 94118",
-                  "phone": "+1 415 668 0662",
+                  "phone": "+1 000 000 000",
                   "image": "/about3.webp"
                 }
               ]
